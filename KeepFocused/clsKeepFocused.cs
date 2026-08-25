@@ -76,7 +76,7 @@ namespace KeepFocused
                 return "dd:MMM:yyyy HH:mm";
             }
             else {
-                return "dd:MMM:yyyy hh:mm";
+                return "dd:MMM:yyyy hh:mm tt";
             }
         }
     }
