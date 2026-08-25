@@ -1,3 +1,5 @@
+
+
 > (A cross platform version written in .NET core is on the way. It will run on Windows, Mac and Ubuntu.)
 
 
@@ -24,4 +26,5 @@ Keep Focused is an enhanced tool for Pomodoro Technique of Time Management. It h
 * Draggable window. You can drag it at any position you like.
 * Record what you are doing in each 25 minute session. Save the information in a text file.
 * Allows you to review your day's activity.
+* Supports 24-hour or 12-hour time format in log entries.
 * Portable application: No installation or enhanced user access is required.
